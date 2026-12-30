@@ -20,8 +20,7 @@ OPENAI_MODEL = "gpt-6-luna"
 
 load_dotenv()
 
-OWNER = "MrrMurzik"
-REPO = os.environ["REPOSITORY"]
+OWNER, REPO = os.environ["REPOSITORY"].split("/", 1)
 GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
 pr_number = int(os.environ["PR_NUMBER"])
 
